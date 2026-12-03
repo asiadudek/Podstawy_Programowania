@@ -1,6 +1,6 @@
+#Napisz program, który oblicza procent nieprawidłowo napełnionych butelek.
 
-
-def wrong_fall(capacity, tolerance):
+def wrong_fall(capacity, tolerance): #pojemnosc
     return lambda x: abs(x - capacity) > capacity * tolerance / 100 
 
 capacity = 500

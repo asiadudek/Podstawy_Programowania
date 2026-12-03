@@ -7,7 +7,7 @@ test_results = [
    {"name":"Paul","result":46},
    {"name":"Barbara","result":52}]
 
-selected = list(filter(lambda x: x["result"] >= 50 and x["result"] <= 70, test_results))
+selected = list(filter(lambda x: x["result"] >= 50 and x["result"] <= 70, test_results)) #x slownik jednego ucznia
 
 print("Students with results between 50 and 70 points:")
 

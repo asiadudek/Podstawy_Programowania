@@ -1,4 +1,4 @@
-#Oblicz i wyświetl całkowitą liczbę punktów zdobytych przez zawodników.
+#Oblicz i wyświetl całkowitą liczbę punktów zdobytych przez zawodników bez najwuekszej i najmniejszej wartosci
 
 scores = [(17,15,16,17,15),
  (16,18,19,17,19),

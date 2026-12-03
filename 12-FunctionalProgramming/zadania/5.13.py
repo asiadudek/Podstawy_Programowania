@@ -9,7 +9,7 @@ medals = [
     {"country": "Peru", "gold": 0, "silver": 1, "bronze": 7},
 ]
 
-countries = list(map(lambda x: x["country"], medals))
+countries = list(map(lambda x: x["country"], medals)) 
 total_medals = list(map(lambda x: x["gold"] + x["silver"] + x["bronze"], medals))
 
 plt.bar(countries, total_medals) #rysuje slupki

@@ -8,4 +8,4 @@ employees = [("Smith","Lucy"),("Jones","Janet"),("Lee","Jerry"),
 result = list(map(lambda x: f"{x[0].upper()}, {x[1]}", employees))
 
 for employee in result:
-    print(employee)
+   print(employee)
